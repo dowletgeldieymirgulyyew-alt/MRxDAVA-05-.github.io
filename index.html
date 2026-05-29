@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Mobile — Все RP Отыгровки</title>
+    <style>
+        :root {
+            --bg-color: #0f111a;
+            --card-bg: #1e2235;
+            --accent-color: #ff4757;
+            --text-color: #ffffff;
+            --text-secondary: #a0a5c1;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: var(--bg-color); color: var(--text-color); padding: 15px; }
+        header { text-align: center; padding: 20px 0; border-bottom: 2px solid var(--card-bg); margin-bottom: 20px; }
+        header h1 { font-size: 24px; color: var(--accent-color); margin-bottom: 5px; }
+        header p { font-size: 14px; color: var(--text-secondary); }
+        .section-title { font-size: 18px; color: var(--accent-color); margin: 20px 0 10px 0; padding-left: 5px; border-left: 3px solid var(--accent-color); }
+        .card { background-color: var(--card-bg); border-radius: 10px; padding: 15px; margin-bottom: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.3); }
+        .card h3 { font-size: 16px; margin-bottom: 10px; color: #2ed573; }
+        .rp-line { background: rgba(0,0,0,0.2); padding: 8px 10px; border-radius: 5px; font-family: monospace; font-size: 14px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; border-left: 3px solid #57606f; }
+        .copy-btn { background: var(--accent-color); border: none; color: white; padding: 4px 8px; font-size: 11px; border-radius: 4px; cursor: pointer; }
+        footer { text-align: center; margin-top: 30px; padding: 15px; color: var(--text-secondary); font-size: 12px; }
+        .ad-box { background: #2f3542; border: 2px dashed var(--accent-color); text-align: center; padding: 15px; border-radius: 10px; margin: 15px 0; color: var(--text-secondary); font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>GRAND MOBILE</h1>
+        <p>Шпаргалка по RP-отыгровкам для собеседований</p>
+    </header>
+
+    <div class="ad-box">
+        🔥 Играешь в Grand Mobile? Скачай <b>War Thunder</b> по ссылке и получи бонус при регистрации!<br>
+        <a href="#" style="color: #ff4757; font-weight: bold; display: inline-block; margin-top: 5px;">ПОЛУЧИТЬ БОНУС</a>
+    </div>
+
+    <div class="section-title">Основные Документы</div>
+
+    <div class="card">
+        <h3>Паспорт</h3>
+        <div class="rp-line"><span>/me сунул руку в карман и достал паспорт</span><button class="copy-btn" onclick="copyText('/me сунул руку в карман и достал паспорт')">Копировать</button></div>
+        <div class="rp-line"><span>/do Паспорт находится в руке.</span><button class="copy-btn" onclick="copyText('/do Паспорт находится в руке.')">Копировать</button></div>
+        <div class="rp-line"><span>/me протянул руку и передал паспорт человеку напротив</span><button class="copy-btn" onclick="copyText('/me протянул руку и передал паспорт человеку напротив')">Копировать</button></div>
+    </div>
+
+    <div class="card">
+        <h3>Медицинская карта</h3>
+        <div class="rp-line"><span>/me залез в правый карман и вытащил мед. карту</span><button class="copy-btn" onclick="copyText('/me залез в правый карман и вытащил мед. карту')">Копировать</button></div>
+        <div class="rp-line"><span>/do Мед. карта в руке.</span><button class="copy-btn" onclick="copyText('/do Мед. карта в руке.')">Копировать</button></div>
+        <div class="rp-line"><span>/me легким движением руки передал мед. карту</span><button class="copy-btn" onclick="copyText('/me легким движением руки передал мед. карту')">Копировать</button></div>
+    </div>
+
+    <div class="card">
+        <h3>Лицензии</h3>
+        <div class="rp-line"><span>/me открыл сумку и достал папку с лицензиями</span><button class="copy-btn" onclick="copyText('/me открыл сумку и достал папку с лицензиями')">Копировать</button></div>
+        <div class="rp-line"><span>/do Папка с лицензиями в руках.</span><button class="copy-btn" onclick="copyText('/do Папка с лицензиями в руках.')">Копировать</button></div>
+        <div class="rp-line"><span>/me передал папку с лицензиями человеку напротив</span><button class="copy-btn" onclick="copyText('/me передал папку с лицензиями человеку напротив')">Копировать</button></div>
+    </div>
+
+    <footer>
+        <p>© 2026 Grand Mobile Wiki Мобильная Шпаргалка</p>
+    </footer>
+
+    <script>
+        function copyText(text) {
+            navigator.clipboard.writeText(text).then(() => {
+                alert('Скопировано: ' + text);
+            });
+        }
+    </script>
+</body>
+</html>
